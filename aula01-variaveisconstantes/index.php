@@ -1,39 +1,40 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8"> <!-- Mais usado globalmente -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- responsividade do código -->
-    <title>Meu primeiro PHP</title> <!-- título (metadados) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu primeiro PHP</title>
 </head>
-<body> <!-- Tudo que aparece na tela -->
+<body>
     <h2>
-    <?php
-        echo "Meu primeiro PHP \u{1F600} ";
+    <?php 
+        echo "Meu primeiro PHP \u{1F600}";
+
+        /*
+        Isso é um comentário    
+        com várias
+        linhas
+        */
+
+        //Quebra de linha antes do próximo echo
+        echo "<br> <br>";
 
         //Váriaveis
         $nome = "Ana";
         $sobrenome = "Cunha";
 
-        // A variável pode ser mudada
+        //A variável pode ser mudada
         $nome = "Ana Claudia";
+        echo "Seja bem-vinda, $nome $sobrenome";
 
         echo "<br> <br>";
-        echo "Seja bem-vinda $nome $sobrenome";
 
-        /* isso é um comentário
-        com várias linhas
-        */
-
-        //Quebra de linha antes do próximo echo
-        echo "<br> <br>";
-        
         const time = "Palmeiras";
+
         echo "Meu time de futebol é " . time;
         echo "<br> <br>";
-
-        //Posso misturar variáveis e constantes
         echo "Seja bem-vinda, $nome $sobrenome seu time é " . time;
-        
+
         echo "<br> <br>";
 
         //Tipos de dados
@@ -41,7 +42,7 @@
         $idade = 45; //int
         $peso = 85.7; //float
         $casado = false; //boolean
-        
+
         echo "$sobrenome $idade $peso";
         echo "<br> <br>";
 
@@ -61,16 +62,16 @@
         var_dump($peso);
         echo "<br>";
 
-        //Constante e variável dentro de outra variável
+        //constante e variável dentro de outra variável
         $frase = "Meu time de futebol é " .time;
         $frase2 = "Meu nome é $nome meu sobrenome é $sobrenome";
         echo($frase);
-        echo "<br>";
+        echo"<br>";
         echo($frase2);
-
-
     ?>
+
     </h2>
-    <p> Meu primeiro parágrafo </p>
+    <p>Meu primeiro parágrafo</p>      
+    
 </body>
-</html> 
+</html>

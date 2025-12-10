@@ -12,12 +12,12 @@
 
     //Exibindo o array
     echo "Array original: ";
-    print_r($array); //é uma função print_r() exibe o array de forma legível
+    print_r($array); //print_r() exibe o array de forma legível
 
     echo "<br>";
     //Adicionando um valor ao final do array
     $array[] = 50;
-    
+
     //Exibindo o array atualizado
     echo "Array após adicionar 50: ";
     print_r($array);
@@ -36,13 +36,13 @@
 
     //Reorganizando os índices do array
     $array = array_values($array);
-    
-    //Exibindo o array após removr o valor
+
+    //Exibindo o array após remover o valor
     echo "Array após remover o valor na posição 2: ";
     print_r($array);
 
     echo "<br>";
-    //Adicionando vários valores
+    // adicionando vários valores
     array_push($array, 60, 3, 22);
     print_r($array);
 
@@ -53,32 +53,33 @@
     //Exibindo o vetor ordenado
     echo "Array após ordenar os valores: ";
     print_r($array);
-
+    
     echo "<br>";
     //Criando um array associativo
     $associativo = [
-        "nome" => "João",
-        "idade" => 30,
+        "nome" => "João", 
+        "idade" => 30, 
         "cidade" => "São Paulo"
     ];
 
     //Exibindo o array associativo
     echo "Array associativo: ";
-    print_r ($associativo);
+    print_r($associativo);
 
     echo "<br>";
-    //Criando um array multidimensional (Matrizes)
+    //Criando um array multidimensional (matrizes)
     $multidimensional = [
         [1, 2, 3],
         [4, 5, 6],
         [7, 8, 9]
     ];
-    //Exibindo o valor na posição [1][2], (4, 5, 6) -> 6
-    echo "Valor na posição [1][2] " . $multidimensional[1][2]; //linha 1 e coluna 2 L C
-    
+
+    //Exibindo o valor na posição [1][2] (4, 5, 6) -> 6
+    echo "Valor na posição [1][2] " . $multidimensional[1][2];
+
+    //Função array_merge()
     echo "<br>";
-    //Função array_merge() - Juntar listas
-    $array1 = [1, 2, 3]; //Unidirecionais
+    $array1 = [1, 2, 3];
     $array2 = [4, 5, 6];
 
     //Mesclando dois arrays
@@ -89,8 +90,7 @@
     print_r($novo_array);
 
     echo "<br>";
-
-    //Função array_search()
+    //função array_search()
     $numeros = [2, 4, 6, 30, 8];
 
     //Procurando o valor 30 no array
@@ -99,7 +99,7 @@
     //Exibindo o índice onde o valor foi encontrado
     echo "O índice do valor 30 é: " . $indice;
     echo "<br>";
-    print_r ($numeros);
+    print_r($numeros);
 
     echo "<br>";
     //Função in_array()
@@ -111,9 +111,8 @@
         echo "O valor 25 está no array.";
     } else {
         echo "O valor 25 não está no array.";
-    }
+    } 
 
-
-   ?>
+    ?>
 </body>
 </html>
