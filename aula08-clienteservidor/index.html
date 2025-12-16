@@ -4,6 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulário de Cadastro</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f2f2f2;
+            padding: 0;
+            margin: 0;
+        }
+
+        .container{ /* DIV */
+            width: 500px;
+            margin: 50px auto;
+            background: #f2f2f2;
+            padding: 25px;
+            border-radius: 10px; /* raio da borda */
+            box-shadow: 0 0 10px rgba(0,0,0,0.2); /* sombra */
+        }
+        
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;/* margem */
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            display: block; 
+            margin-top: 15px;
+        }
+
+        input, textarea {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px; /* cantos arredondados */
+        }
+
+        textarea {
+            resize: vertical; /* pode redimencionar na vertical */
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer; /* mouse muda o formato quando fica encima */
+        }
+
+        button:hover { /* efeito ao passar o mouse encima */
+            background: #004c99;
+        }
+
+    </style>
 </head>
 <body>
     <div class="container">
